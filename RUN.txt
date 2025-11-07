@@ -1,0 +1,2 @@
+Google translitration
+(dt-translit) F:\1_scripts\Language_Transliteration_server\3_DT_DEDUCE MACHINE TRANSLATOR (DMT)_v1\transl>Streamlit run transliterate_app.py
